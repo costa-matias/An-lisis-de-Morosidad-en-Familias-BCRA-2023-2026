@@ -35,7 +35,7 @@ Analizar la evolución del riesgo crediticio en las familias argentinas entre 20
 
 ## Informe completo
 Podés ver el informe completo del proyecto en formato PDF:  
-[Informe de Morosidad en el Crédito a Familias - BCRA](./reports/Informe_Morosidad_en_el_Credito_a_Familias_Argentinas.pdf)
+[Informe de Morosidad en el Crédito a Familias - BCRA](reports/Informe%20Morosidad%20en%20el%20Cr%C3%A9dito%20a%20Familias%20Argentinas.pdf)
 
 **Autor:**  
 **Matías Costa**  
